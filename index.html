@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="card">
+
+    <h1 id="app name">Weather App</h1>
+
+    <div class="search-bar">
+        <div class="search">
+           <input type="text"
+           id="cityInput"
+           placeholder="Enter city name"
+           autocomplete="off">
+
+           <button id="clearBtn" type="button" title="Clear">&times;</button>
+
+           <button id="searchBtn" type="button">
+              <i class="fa-solid fa-magnifying-glass"></i>
+           </button>
+
+           <ul class="suggestions" id="suggestions"></ul>
+
+        </div>
+
+       <div class="controls">
+          <button id="locationBtn">📍</button>
+          <div class="unit-toggle">
+             <button id="celsiusBtn" class="active">°C</button>
+             <button id="fahrenheitBtn">°F</button>
+          </div>
+       </div>
+    </div>
+
+     
+
+    <div class="weather">
+
+        <img src="image/cloud.png" class="weather-icon" id="weatherIcon">
+
+        <div class="temp-box">
+            <i class="fa-solid fa-temperature-half temp-icon"></i>
+            <h2 id="temp">30°C</h2>
+        </div>
+        
+        <h1 id="city">City</h1>
+
+        <div class="date-time">
+            <p id="date">Date</p>
+            <p id="time">Time</p>
+        </div>
+
+        <h3 id="weatherName"></h3>
+        <p id="description"></p>
+
+        <div class="details" id="details" style="display:none;">
+
+            <div class="col">
+                <i class="fa-solid fa-droplet icon"></i>
+                <div>
+                    <p id="humidity">65%</p>
+                    <span>Humidity</span>
+                </div>
+            </div>
+
+            <div class="col">
+                <i class="fa-duotone fa-solid fa-wind"></i>
+                <div>
+                    <p id="wind">12 km/h</p>
+                    <span>Wind Speed</span>
+                </div>
+            </div>
+
+            <div class="col">
+                <i class="fa-solid fa-gauge-high icon"></i>
+                <div>
+                    <p id="pressure">1009 hPa</p>
+                    <span>Pressure</span>
+                </div>
+            </div>
+
+        </div>
+
+       <div class="forecast-hourly" id="forecastHourly" style="display:none;">
+            <h3>Next 5 Hours Forecast</h3>
+            <div id="forecast_hrs"></div>
+        </div>
+
+        <div class="forecast-day" id="forecastDay" style="display:none;">
+            <h3>5-Day Forecast</h3>
+            <div id="forecast_day"></div>
+        </div>
+
+        <div class="trends" id="trends" style="display:none;"></div>
+
+        <p class="error" id="error"></p>
+
+    </div>
+    
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
